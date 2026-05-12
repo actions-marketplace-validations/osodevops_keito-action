@@ -1,0 +1,27 @@
+name: Keito Activity Drafts
+
+on:
+  pull_request:
+    types: [closed]
+  pull_request_review:
+    types: [submitted]
+  push:
+    branches-ignore:
+      - main
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: osodevops/keito-action@v1
+        with:
+          api-key: ${{ secrets.KEITO_API_KEY }}
+          account-id: ${{ secrets.KEITO_ACCOUNT_ID }}
+          mode: activity
+          config-path: .keito/config.yml
