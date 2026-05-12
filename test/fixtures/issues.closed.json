@@ -1,0 +1,21 @@
+{
+  "action": "closed",
+  "issue": {
+    "number": 42,
+    "title": "Fix auth bug",
+    "html_url": "https://github.com/osodevops/keito-action/issues/42",
+    "closed_at": "2026-05-12T10:00:00Z",
+    "user": {
+      "login": "bear"
+    },
+    "labels": [
+      {
+        "name": "time: 1h"
+      }
+    ]
+  },
+  "repository": {
+    "full_name": "osodevops/keito-action",
+    "default_branch": "main"
+  }
+}
