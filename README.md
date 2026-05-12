@@ -155,3 +155,23 @@ npm run build
 ```
 
 The bundled `dist/index.js` is committed for GitHub Action releases.
+
+## GitHub Marketplace Release
+
+GitHub Marketplace requires this repository to stay focused on one action:
+
+- Make the repository public before publishing.
+- Keep a single root `action.yml`.
+- Keep release code and docs in this repository.
+- Do not add workflow files to this repository.
+- Accept the GitHub Marketplace Developer Agreement for the owning account or
+  organization.
+- Publish by drafting a GitHub release from `action.yml` and selecting
+  **Publish this Action to the GitHub Marketplace**.
+- Use a semantic tag such as `v1.0.0`, then move the major tag `v1` to the same
+  commit after release.
+
+Suggested Marketplace categories:
+
+- Primary: Utilities
+- Secondary: Project management
