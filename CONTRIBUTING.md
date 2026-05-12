@@ -25,3 +25,6 @@ git diff -- dist/index.js
 - Preserve compatibility with the Keito CLI v2 API contract.
 - Add tests for every new event parser or billing heuristic.
 - Do not log API keys, GitHub tokens, or full request headers.
+- Do not add `.github/workflows/*` to this repository. GitHub Marketplace
+  action repositories must not contain workflow files.
+- Keep release readiness docs current if GitHub Marketplace requirements change.

@@ -294,10 +294,14 @@ permissions:
     - Security notes.
 
 11. Add CI and release automation.
-    - `npm ci`, tests, typecheck, bundle check.
+    - Keep automated CI outside this Marketplace action repository, or run
+      checks manually before release.
     - Verify `dist/index.js` is up to date.
-    - Dependabot/Renovate for npm dependencies.
-    - Release workflow creates semver tags and moves `v1`.
+    - Do not add `.github/workflows/*`; GitHub Marketplace requires action
+      repositories to contain no workflow files.
+    - Make the repository public and accept the GitHub Marketplace Developer
+      Agreement before publishing the first release.
+    - Release with semver tags and move `v1`.
 
 12. Prepare Marketplace launch.
     - Confirm public repo slug and action `name`.
@@ -395,7 +399,7 @@ Duration: 2-4 days
 
 Deliverables:
 - Bundled `dist/index.js`.
-- CI/release workflows.
+- Manual or external CI/release checklist.
 - Security docs.
 - Marketplace-ready README.
 - Dogfood workflow and launch checklist.
